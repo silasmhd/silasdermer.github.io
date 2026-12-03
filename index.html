@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Silas Dermer</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="resources/favResources/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="resources/favResources/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="resources/favResources/favicon-16x16.png">
+    <link rel="manifest" href="resources/favResources/site.webmanifest">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="resources/css/header.css">
+    <link rel="stylesheet" href="resources/css/main.css">
+
+    <script>
+      (function () {
+        var saved = localStorage.getItem("mode");
+        if (saved === "light") {
+          document.documentElement.setAttribute("data-mode", "light");
+        }
+      })();
+    </script>
+    
+    <script src="resources/js/controls.js" defer></script>
+</head>
+<body>
+    <div class="bg-layer" aria-hidden="true"></div>
+    <header class="navbar">
+        <div class="navbar-content">
+            <a href="#top" class="name">
+                <h1>Silas Dermer</h1> 
+            </a>
+            <nav class="local">
+                <a class="nav-link" href="#skills">skills</a>
+                <a class="nav-link" href="#about">education</a>
+                <a class="nav-link" href="#experience">experience</a>
+                <a class="nav-link" href="#projects">projects</a>
+                <!-- <a class="nav-link" href="#music">music</a> -->
+                <a class="nav-link" href="#interests">interests</a>
+                <a class="nav-link" href="#contact">contacts</a>
+            </nav>
+            <button id="mode-toggle" class="mode-toggle" aria-label="Switch between dark and light mode" title="Switch mode">
+                <span class="mode-icon mode-icon-dark" aria-hidden="true">
+                    <svg width="50%" height="50%" style="padding-bottom: 3%; padding-left: 2%;" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3.32031 11.6835C3.32031 16.6541 7.34975 20.6835 12.3203 20.6835C16.1075 20.6835 19.3483 18.3443 20.6768 15.032C19.6402 15.4486 18.5059 15.6834 17.3203 15.6834C12.3497 15.6834 8.32031 11.654 8.32031 6.68342C8.32031 5.50338 8.55165 4.36259 8.96453 3.32996C5.65605 4.66028 3.32031 7.89912 3.32031 11.6835Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                <span class="mode-icon mode-icon-light" aria-hidden="true">
+                    <svg width="50%" height="50%" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 12H5M5.00006 19L7.00006 17M12 19V21M17 17L19 19M5 5L7 7M19 12H21M16.9999 7L18.9999 5M12 3V5M15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9C13.6569 9 15 10.3431 15 12Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="top" class="about">
+            <h2>Security Analyst &bull; Cybersecurity, B.S. &mdash; Oregon State University</h2>
+        </section>
+        
+        <section class="panel">
+            <h2>Hello, this is an outdated address for my site.</h2>
+            <p>The new url is
+                <a href="https://silasmhd.github.io/">https://silasmhd.github.io/</a>
+            </p>
+        </section>
+
+        <section class="panel">
+            <h2>Hi, I'm Silas Dermer.</h2>
+             <p class="intro">
+                I just graduated from Oregon State University’s College of Engineering with a degree in Computer Science. My focus was Cybersecurity, which gave me the incredible opportunity to work at ORTSOC where I gained hands-on experience as a Security Engineer and Network Security Analyst. I also had the opportunity to work in penetration testing and governance, risk, and compliance, gaining experience in security operations, documentation, risk assessment, and compliance.
+            </p>
+            <p class="intro">    
+                As a side project I’ve been building out a personal homelab using NixOS, which has taught me a great deal about system configuration and infrastructure. I’ve also been experimenting with my older devices, trying to recreate exploits or find my own. Some of other my hobbies include sports, music and jewelry making.
+            </p>
+            <p class="intro">
+                My professional experience includes the hospitality industry and the performing arts industry. These roles strengthened my communication and ability to work effectively in fast-paced team environments.
+            </p>
+            <p class="intro">
+                I’m eager to learn more about Cybersecurity and Software Engineering and to work with anyone. I’ve found that you can learn so much and get amazing results just by collaborating with a wide range of people.
+            </p>
+            <p class="intro">
+                Feel free to reach out to me if you want to chat or discuss opportunities. Have a great day!
+            </p>
+        
+            
+            <div class="grid" style="grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));">
+                <a href="resources/other/Silas-Dermer-Resume.pdf" target="_blank">
+                    <article class="card contact">
+                        <div class="head">
+                            <h3>
+                                Resume
+                                <svg width="18px" height="18px" viewBox="0 0 24 24" id="export" data-name="Flat Line" xmlns="http://www.w3.org/2000/svg" class="icon flat-line">
+                                    <polyline id="primary" points="17 3 21 3 21 7" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3;"></polyline>
+                                    <line id="primary-2" data-name="primary" x1="11" y1="13" x2="21" y2="3" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3;"></line>
+                                    <path id="primary-3" data-name="primary" d="M19,13.89V20a1,1,0,0,1-1,1H4a1,1,0,0,1-1-1V6A1,1,0,0,1,4,5h6.11" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3;"></path>
+                                </svg>
+                            </h3>
+                        </div>
+                        <!-- <a href="/Silas-Dermer-Resume.pdf" download="" style="display: inline-block;">
+                            <p>
+                                Download
+                                <svg width="15px" height="15px" viewBox="0 0 24 24" fill="none" >
+                                    <path d="M3 15C3 17.8284 3 19.2426 3.87868 20.1213C4.75736 21 6.17157 21 9 21H15C17.8284 21 19.2426 21 20.1213 20.1213C21 19.2426 21 17.8284 21 15" stroke="#1C274C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M12 3V16M12 16L16 11.625M12 16L8 11.625" stroke="#1C274C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </p>
+                        </a>
+                        -->
+                    </article>
+                </a>
+            </div>
+
+        </section>
+
+        <section class="panel none" id="skills">
+            <h2>Skills</h2>
+
+            <h3 class="subhead">Languages</h3>
+            <p class="tag-row">
+                <span class="tag surface">C</span>
+                <span class="tag surface">C++</span>
+                <span class="tag surface">Python</span>
+                <span class="tag surface">Bash</span>
+                <span class="tag surface">Rust</span>
+                <span class="tag surface">Java</span>
+                <span class="tag surface">SQL</span>
+                <span class="tag surface">JavaScript</span>
+                <span class="tag surface">HTML</span>
+                <span class="tag surface">CSS</span>
+                <span class="tag surface">Assembly</span>
+            </p>
+
+            <h3 class="subhead">Frameworks &amp; Programs</h3>
+            <p class="tag-row">
+                <span class="tag surface">Node.js</span>
+                <span class="tag surface">React</span>
+                <span class="tag surface">Git</span>
+                <span class="tag surface">GitHub</span>
+                <span class="tag surface">VS Code</span>
+                <span class="tag surface">Visual Studio</span>
+                <span class="tag surface">Ghidra</span>
+                <span class="tag surface">GDB</span>
+                <span class="tag surface">Kibana</span>
+            </p>
+
+            <h3 class="subhead">Tools &amp; Concepts</h3>
+            <p class="tag-row">
+                <span class="tag surface">AWS</span>
+                <span class="tag surface">Virtualization</span>
+                <span class="tag surface">Ansible</span>
+                <span class="tag surface">Terraform</span>
+                <span class="tag surface">CIS Controls</span>
+                <span class="tag surface">NIST</span>
+            </p>
+
+            <h3 class="subhead">Operating Systems</h3>
+            <p class="tag-row">
+                <span class="tag surface">Ubuntu</span>
+                <span class="tag surface">AlmaLinux</span>
+                <span class="tag surface">Kali</span>
+                <span class="tag surface">NixOS</span>
+                <span class="tag surface">MacOS</span>
+                <span class="tag surface">Windows</span>
+            </p>
+        </section>
+
+        <section id="about" class="panel">
+            <h2>Education</h2>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <h3>Oregon State University</h3>
+                    <span class="entry-date">Graduated June 2026</span>
+                </div>
+                <p class="entry-sub">Bachelor of Science &mdash; Cybersecurity</p>
+                <p class="entry-sub">GPA 3.71</p>
+            </div>
+
+            <h3 class="subhead">Relevant Coursework</h3>
+            <p class="tag-row">
+                <span class="tag">Systems Administration</span>
+                <span class="tag">Enterprise Defense</span>
+                <span class="tag">Network Security</span>
+                <span class="tag">Digital Forensics</span>
+                <span class="tag">Machine Learning &amp; Data Mining</span>
+                <span class="tag">Cryptography</span>
+                <span class="tag">Computer Networks</span>
+                <span class="tag">Web Development</span>
+                <span class="tag">Software Development</span>
+                <span class="tag">Operating Systems</span>
+                <span class="tag">Computer Architecture &amp; Assembly</span>
+            </p>
+            <h3 class="subhead">Club Involvement</h3>
+                <span class="tag">CFT League</span>
+                <span class="tag">Security Club</span>
+                <span class="tag">WiCyS</span>
+        </section>
+
+        <section id="experience" class="panel">
+            <h2>Experience</h2>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <h3>Security Analyst &mdash; ORTSOC</h3>
+                    <span class="entry-date">Sept 2025 &ndash; June 2026</span>
+                </div>
+                <p class="entry-sub">Corvallis, Oregon</p>
+                <ul class="entry-list">
+                    <li>Protected clients including educational institutions and municipalities throughout Oregon and Washington</li>
+                    <li>Trained in clinical rotations across Network Security Monitoring, Assessment, Threat Intelligence, Security Engineering, Threat Hunting, and Penetration Testing</li>
+                    <li>Built project management, teamwork, and client communication skills while handling classified information</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="entry-head">
+                    <h3>Stagehand &mdash; Rhino Staging</h3>
+                    <span class="entry-date">June 2023 &ndash; present</span>
+                </div>
+                <p class="entry-sub">Ridgefield, Washington</p>
+                <ul class="entry-list">
+                    <li>Complied with safety regulations while working for nationally touring musicians</li>
+                    <li>Communicated effectively as part of a safety-critical team</li>
+                    <li>Operated equipment to build scaffolding, speaker systems, and lighting for a large concert venue</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="panel none" id="projects">
+            <h2>Projects</h2>
+            <div class="grid">
+                <article class="card">
+                    <div class="head">
+                        <h3>Honeypot</h3>
+                        <span class="entry-date">2026</span>
+                    </div>
+                    <p>
+                        Built T-Pot honeypots behind ORTSOC's firewall, forwarding alerts into
+                        existing Elastic infrastructure. Configured SSH, Telnet, HTTP, HTTPS, RDP,
+                        FTP, SMB/NetBIOS, MySQL, and other emulated services, and set it up to work
+                        with client sensors so honeypots could be offered to clients. Worked in a
+                        team of three as a special-credit class project.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="head">
+                        <h3>Automating WireGuard Setup</h3>
+                        <span class="entry-date">2026</span>
+                    </div>
+                    <p>
+                        Wrote an Ansible playbook to set up and update WireGuard and its configs
+                        on a workstation with a single run. Learned WireGuard from scratch alongside
+                        ORTSOC's internal specifications, working asynchronously with other student
+                        analysts and writing comprehensive handoff notes.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="head">
+                        <h3>Custom Shell (xv6)</h3>
+                        <span class="entry-date">2025</span>
+                    </div>
+                    <p>
+                        Modified the xv6 teaching operating system to add more modern OS concepts,
+                        implementing network drivers, paging, traps, and syscalls. Adapted a
+                        pre-existing codebase, learned real system architecture, and maintained
+                        clear documentation for future contributors.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="head">
+                        <h3>AWS</h3>
+                        <span class="entry-date">2025</span>
+                    </div>
+                    <p>
+                        Coming soon
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="head">
+                        <h3>Enterprise Domain Management</h3>
+                        <span class="entry-date">2025</span>
+                    </div>
+                    <p>
+                        Coming soon
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="head">
+                        <h3>Machine Learning</h3>
+                        <span class="entry-date">2025</span>
+                    </div>
+                    <p>
+                        Coming soon
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="head">
+                        <h3>Polution Visulization</h3>
+                        <span class="entry-date">2025</span>
+                    </div>
+                    <p>
+                        Coming soon
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="head">
+                        <h3>Databases</h3>
+                        <span class="entry-date">2025</span>
+                    </div>
+                    <p>
+                        Coming soon
+                    </p>
+                </article>
+
+            </div>
+        </section> 
+
+            <!--
+        <section id="music" class="panel music">
+            <h2>Music</h2>
+            <p class="intro">
+                I write and produce music in my spare time &mdash; mostly ambient, cinematic,
+                and jazz-influenced pieces made in Reason Studios.
+            </p>
+
+            <div class="track">
+                <div class="track-head">
+                    <h3>Caves</h3>
+                    <span class="entry-date">original</span>
+                </div>
+                <p>A chill piece that reminds me of water dripping in a cave.</p>
+                <audio controls src="songs/Caves.wav"></audio>
+            </div>
+
+            <div class="track">
+                <div class="track-head">
+                    <h3>Boss mode</h3>
+                    <span class="entry-date">original</span>
+                </div>
+                <p>Something that feels like boss music.</p>
+                <audio controls src="songs/boss mode actual final.wav"></audio>
+            </div>
+
+            <div class="track">
+                <div class="track-head">
+                    <h3>S2 Jazz</h3>
+                    <span class="entry-date">original</span>
+                </div>
+                <p>A jazz piece made while messing around with an arpeggiator.</p>
+                <audio controls src="songs/s2 jazz  song.wav"></audio>
+            </div>
+
+            <div class="track">
+                <div class="track-head">
+                    <h3>Thor I Am</h3>
+                    <span class="entry-date">original</span>
+                </div>
+                <p>Made while first learning Reason Studios.</p>
+                <audio controls src="songs/thor i am2.wav"></audio>
+            </div>
+        </section>
+-->
+
+        <section id="interests" class="panel">
+            <h2>Hobbies</h2>
+            <p class="intro">
+                I run a home lab on NixOS, I'm involved with Women in Cybersecurity (WiCyS),
+                and I compete in CTFs for fun. I also like finding vulnerabilities in my old
+                devices &mdash; an iPod Touch, a Kindle, a Wii U, and a Samsung tablet have all
+                been fair game.
+            </p>
+            <h3 class="subhead">Sports</h3>
+            <p class="tag-row">
+                <span class="tag">Rock Climbing</span>
+                <span class="tag">Running</span>
+                <span class="tag">Soccer</span>
+                <span class="tag">Basketball</span>
+            </p>
+            <h3 class="subhead">Art</h3>
+            <p class="tag-row">
+                <span class="tag">Jewelry Making</span>
+                <span class="tag">Flute</span>
+                <span class="tag">Saxophone</span>
+                <span class="tag">Trumpet</span>
+                <span class="tag">Piano</span>
+                <span class="tag">Guitar</span>
+            </p>
+            <h3 class="subhead">Games</h3>
+            <p class="tag-row">
+                <span class="tag">D&amp;D</span>
+                <span class="tag">MTG</span>
+                <span class="tag">Tarraria</span>
+                <span class="tag">Noita</span>
+            </p>
+        </section>
+        <section id="contact" class="panel">
+            <h2>Contacts</h2>
+            <p class="intro">
+                Let me know if you want to schedule a chat!
+            </p>
+            <div class="grid">
+                <a href="mailto:silasdermer@gmail.com" target="_blank">
+                    <article class="card contact">
+                        <div class="head">
+                            <h3>
+                                Email
+                                <svg width="18px" height="18px" viewBox="0 0 24 24" id="export" data-name="Flat Line" xmlns="http://www.w3.org/2000/svg" class="icon flat-line">
+                                    <polyline id="primary" points="17 3 21 3 21 7" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3;"></polyline>
+                                    <line id="primary-2" data-name="primary" x1="11" y1="13" x2="21" y2="3" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3;"></line>
+                                    <path id="primary-3" data-name="primary" d="M19,13.89V20a1,1,0,0,1-1,1H4a1,1,0,0,1-1-1V6A1,1,0,0,1,4,5h6.11" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3;"></path>
+                                </svg>
+                            </h3>
+                        </div>
+                        <p onclick="event.preventDefault(); copy('silasdermer@gmail.com')" onmouseout="resetTool()">
+                            silasdermer@gmail.com
+                            <svg width="15px" height="15px" viewBox="0 0 24 24" fill="none" >
+                                <path d="M3 16V4C3 2.89543 3.89543 2 5 2H15M9 22H18C19.1046 22 20 21.1046 20 20V8C20 6.89543 19.1046 6 18 6H9C7.89543 6 7 6.89543 7 8V20C7 21.1046 7.89543 22 9 22Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span class="tooltiptext" id="Tooltip1">Copy to clipboard</span>
+                        </p>
+                    </article>
+                </a>
+                <a href="https://github.com/silasmhd" target="_blank">
+                    <article class="card contact">
+                        <div class="head">
+                            <h3>
+                                GitHub
+                                <svg width="18px" height="18px" viewBox="0 0 24 24" id="export" data-name="Flat Line" xmlns="http://www.w3.org/2000/svg" class="icon flat-line">
+                                    <polyline id="primary" points="17 3 21 3 21 7" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3;"></polyline>
+                                    <line id="primary-2" data-name="primary" x1="11" y1="13" x2="21" y2="3" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3;"></line>
+                                    <path id="primary-3" data-name="primary" d="M19,13.89V20a1,1,0,0,1-1,1H4a1,1,0,0,1-1-1V6A1,1,0,0,1,4,5h6.11" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3;"></path>
+                                </svg>
+                            </h3>
+                        </div>
+                        <p onclick="event.preventDefault(); copy('silasmhd')" onmouseout="resetTool()">
+                            silasmhd
+                            <svg width="15px" height="15px" viewBox="0 0 24 24" fill="none" >
+                                <path d="M3 16V4C3 2.89543 3.89543 2 5 2H15M9 22H18C19.1046 22 20 21.1046 20 20V8C20 6.89543 19.1046 6 18 6H9C7.89543 6 7 6.89543 7 8V20C7 21.1046 7.89543 22 9 22Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span class="tooltiptext" id="Tooltip2">Copy to clipboard</span>
+                        </p>
+                    </article>
+                </a>
+                <a href="https://discord.com/users/1170584512934182953" target="_blank">
+                    <article class="card contact">
+                        <div class="head">
+                            <h3>
+                                Discord
+                                <svg width="18px" height="18px" viewBox="0 0 24 24" id="export" data-name="Flat Line" xmlns="http://www.w3.org/2000/svg" class="icon flat-line">
+                                    <polyline id="primary" points="17 3 21 3 21 7" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3;"></polyline>
+                                    <line id="primary-2" data-name="primary" x1="11" y1="13" x2="21" y2="3" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3;"></line>
+                                    <path id="primary-3" data-name="primary" d="M19,13.89V20a1,1,0,0,1-1,1H4a1,1,0,0,1-1-1V6A1,1,0,0,1,4,5h6.11" style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 3;"></path>
+                                </svg>
+                            </h3>
+                        </div>
+                        <p onclick="event.preventDefault(); copy('somethingsburning')" onmouseout="resetTool()">
+                            somethingsburning
+                            <svg width="15px" height="15px" viewBox="0 0 24 24" fill="none" >
+                                <path d="M3 16V4C3 2.89543 3.89543 2 5 2H15M9 22H18C19.1046 22 20 21.1046 20 20V8C20 6.89543 19.1046 6 18 6H9C7.89543 6 7 6.89543 7 8V20C7 21.1046 7.89543 22 9 22Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span class="tooltiptext" id="Tooltip3">Copy to clipboard</span>
+                        </p>
+                    </article>
+                </a>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Silas Dermer <span class="cursor">&nbsp;</span>
+    </footer>
+</body>
+</html>
